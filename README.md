@@ -56,6 +56,14 @@ The sounds come from `flash.dynamic.download.url` + `flash.dynamic.download.samp
 
 Disabling a song replaces its name and sound on all of its disks and stops that project from being burned again. Anyone who already loaded the song only stops hearing it when they reload the client.
 
+**Trax songs**
+
+![The panel's Trax songs page, with the burned songs and the Burn a disk form](docs/panel-songs.png)
+
+**A song's page**
+
+![A song's page in the panel, with its track, its cartridges, the Send a disk form and the Disable button](docs/panel-song.png)
+
 ## Install
 
 1. Back up the database, also before updating. The plugin creates and updates the `trax_projects` and `trax_burns` tables by itself:
