@@ -1,0 +1,22 @@
+{
+ "title": "Trax Editor",
+ "template": {
+  "name": "needle",
+  "width": 27,
+  "height": 119,
+  "elements": [
+   {
+    "tag": "static_bitmap",
+    "name": "needle",
+    "x": 0,
+    "y": 0,
+    "width": 27,
+    "height": 119,
+    "vars": {
+     "asset_uri": "art/needle.png"
+    },
+    "children": []
+   }
+  ]
+ }
+}

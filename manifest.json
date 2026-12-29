@@ -1,0 +1,9 @@
+{
+    "Name": "Trax",
+    "Key": "trax",
+    "Version": "0.1.0",
+    "Author": "",
+    "Dependencies": [],
+    "ApiVersion": 1,
+    "TablePrefix": "trax_"
+}

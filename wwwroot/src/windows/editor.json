@@ -1,0 +1,6001 @@
+{
+ "title": "Trax Editor",
+ "template": {
+  "name": "editor",
+  "width": 585,
+  "height": 329,
+  "elements": [
+   {
+    "tag": "static_bitmap",
+    "name": "art",
+    "x": 0,
+    "y": 0,
+    "width": 585,
+    "height": 329,
+    "vars": {
+     "asset_uri": "art/window.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "text",
+    "name": "title",
+    "x": 230,
+    "y": 5,
+    "width": 125,
+    "height": 14,
+    "vars": {
+     "text_style": "bold",
+     "text_color": 16777215,
+     "auto_size": "center",
+     "word_wrap": false
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "close_on",
+    "x": 566,
+    "y": 6,
+    "width": 13,
+    "height": 13,
+    "vars": {
+     "asset_uri": "art/close.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "close_down",
+    "x": 566,
+    "y": 6,
+    "width": 13,
+    "height": 13,
+    "vars": {
+     "asset_uri": "art/close_down.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "close",
+    "x": 563,
+    "y": 3,
+    "width": 19,
+    "height": 19,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "switch_art",
+    "x": 8,
+    "y": 5,
+    "width": 92,
+    "height": 16,
+    "vars": {
+     "asset_uri": "art/switch.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "text",
+    "name": "switch_text",
+    "x": 10,
+    "y": 6,
+    "width": 88,
+    "height": 14,
+    "vars": {
+     "text_style": "regular",
+     "text_color": 1451563,
+     "auto_size": "center",
+     "word_wrap": false
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "switch",
+    "x": 8,
+    "y": 5,
+    "width": 92,
+    "height": 16,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "cartridge_0",
+    "x": 25,
+    "y": 38,
+    "width": 29,
+    "height": 31,
+    "vars": {
+     "asset_uri": "art/cartridge.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "label_0",
+    "x": 30,
+    "y": 41,
+    "width": 19,
+    "height": 17,
+    "vars": {
+     "asset_uri": "art/label.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "text",
+    "name": "name_0",
+    "x": 57,
+    "y": 37,
+    "width": 90,
+    "height": 34,
+    "vars": {
+     "text_style": "regular",
+     "text_color": 16777215,
+     "auto_size": "none",
+     "word_wrap": true
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "row_0",
+    "x": 19,
+    "y": 35,
+    "width": 128,
+    "height": 36,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "cartridge_1",
+    "x": 25,
+    "y": 75,
+    "width": 29,
+    "height": 31,
+    "vars": {
+     "asset_uri": "art/cartridge.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "label_1",
+    "x": 30,
+    "y": 78,
+    "width": 19,
+    "height": 17,
+    "vars": {
+     "asset_uri": "art/label.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "text",
+    "name": "name_1",
+    "x": 57,
+    "y": 74,
+    "width": 90,
+    "height": 34,
+    "vars": {
+     "text_style": "regular",
+     "text_color": 16777215,
+     "auto_size": "none",
+     "word_wrap": true
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "row_1",
+    "x": 19,
+    "y": 72,
+    "width": 128,
+    "height": 36,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "cartridge_2",
+    "x": 25,
+    "y": 112,
+    "width": 29,
+    "height": 31,
+    "vars": {
+     "asset_uri": "art/cartridge.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "label_2",
+    "x": 30,
+    "y": 115,
+    "width": 19,
+    "height": 17,
+    "vars": {
+     "asset_uri": "art/label.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "text",
+    "name": "name_2",
+    "x": 57,
+    "y": 111,
+    "width": 90,
+    "height": 34,
+    "vars": {
+     "text_style": "regular",
+     "text_color": 16777215,
+     "auto_size": "none",
+     "word_wrap": true
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "row_2",
+    "x": 19,
+    "y": 109,
+    "width": 128,
+    "height": 36,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "page_left_on",
+    "x": 57,
+    "y": 159,
+    "width": 6,
+    "height": 10,
+    "vars": {
+     "asset_uri": "art/page_left_on.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "page_left_off",
+    "x": 57,
+    "y": 159,
+    "width": 6,
+    "height": 10,
+    "vars": {
+     "asset_uri": "art/page_left_off.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "page_left",
+    "x": 51,
+    "y": 154,
+    "width": 18,
+    "height": 20,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "page_right_on",
+    "x": 106,
+    "y": 159,
+    "width": 6,
+    "height": 10,
+    "vars": {
+     "asset_uri": "art/page_right_on.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "page_right_off",
+    "x": 106,
+    "y": 159,
+    "width": 6,
+    "height": 10,
+    "vars": {
+     "asset_uri": "art/page_right_off.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "page_right",
+    "x": 100,
+    "y": 154,
+    "width": 18,
+    "height": 20,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "text",
+    "name": "page",
+    "x": 64,
+    "y": 157,
+    "width": 41,
+    "height": 14,
+    "vars": {
+     "text_style": "regular",
+     "text_color": 10601674,
+     "auto_size": "center",
+     "word_wrap": false
+    },
+    "children": []
+   },
+   {
+    "tag": "container",
+    "name": "slots_pager",
+    "x": 506,
+    "y": 143,
+    "width": 64,
+    "height": 17,
+    "vars": {},
+    "children": [
+     {
+      "tag": "static_bitmap",
+      "name": "slots_left_on",
+      "x": 9,
+      "y": 3,
+      "width": 6,
+      "height": 10,
+      "vars": {
+       "asset_uri": "art/page_left_on.png"
+      },
+      "children": []
+     },
+     {
+      "tag": "static_bitmap",
+      "name": "slots_left_off",
+      "x": 9,
+      "y": 3,
+      "width": 6,
+      "height": 10,
+      "vars": {
+       "asset_uri": "art/page_left_off.png"
+      },
+      "children": []
+     },
+     {
+      "tag": "region",
+      "name": "slots_left",
+      "x": 3,
+      "y": -2,
+      "width": 18,
+      "height": 20,
+      "vars": {},
+      "children": []
+     },
+     {
+      "tag": "static_bitmap",
+      "name": "slots_right_on",
+      "x": 49,
+      "y": 3,
+      "width": 6,
+      "height": 10,
+      "vars": {
+       "asset_uri": "art/page_right_on.png"
+      },
+      "children": []
+     },
+     {
+      "tag": "static_bitmap",
+      "name": "slots_right_off",
+      "x": 49,
+      "y": 3,
+      "width": 6,
+      "height": 10,
+      "vars": {
+       "asset_uri": "art/page_right_off.png"
+      },
+      "children": []
+     },
+     {
+      "tag": "region",
+      "name": "slots_right",
+      "x": 43,
+      "y": -2,
+      "width": 18,
+      "height": 20,
+      "vars": {},
+      "children": []
+     },
+     {
+      "tag": "text",
+      "name": "slots",
+      "x": 16,
+      "y": 1,
+      "width": 32,
+      "height": 14,
+      "vars": {
+       "text_style": "regular",
+       "text_color": 10601674,
+       "auto_size": "center",
+       "word_wrap": false
+      },
+      "children": []
+     }
+    ]
+   },
+   {
+    "tag": "text",
+    "name": "message",
+    "x": 126,
+    "y": 160,
+    "width": 98,
+    "height": 24,
+    "vars": {
+     "text_style": "regular",
+     "text_color": 16771488,
+     "auto_size": "none",
+     "word_wrap": true
+    },
+    "children": []
+   },
+   {
+    "tag": "text",
+    "name": "title_0",
+    "x": 172,
+    "y": 33,
+    "width": 86,
+    "height": 14,
+    "vars": {
+     "text_style": "bold",
+     "text_color": 0,
+     "auto_size": "center",
+     "word_wrap": false,
+     "etching_color": 4282137660,
+     "etching_position": "bottom"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "slot_0",
+    "x": 167,
+    "y": 29,
+    "width": 96,
+    "height": 22,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_0_1",
+    "x": 181,
+    "y": 61,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_0_1",
+    "x": 182,
+    "y": 62,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_0_1",
+    "x": 180,
+    "y": 60,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_0_1",
+    "x": 180,
+    "y": 60,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_0_2",
+    "x": 205,
+    "y": 61,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_0_2",
+    "x": 206,
+    "y": 62,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_0_2",
+    "x": 204,
+    "y": 60,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_0_2",
+    "x": 204,
+    "y": 60,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_0_3",
+    "x": 229,
+    "y": 61,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_0_3",
+    "x": 230,
+    "y": 62,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_0_3",
+    "x": 228,
+    "y": 60,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_0_3",
+    "x": 228,
+    "y": 60,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_0_4",
+    "x": 181,
+    "y": 85,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_0_4",
+    "x": 182,
+    "y": 86,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_0_4",
+    "x": 180,
+    "y": 84,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_0_4",
+    "x": 180,
+    "y": 84,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_0_5",
+    "x": 205,
+    "y": 85,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_0_5",
+    "x": 206,
+    "y": 86,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_0_5",
+    "x": 204,
+    "y": 84,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_0_5",
+    "x": 204,
+    "y": 84,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_0_6",
+    "x": 229,
+    "y": 85,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_0_6",
+    "x": 230,
+    "y": 86,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_0_6",
+    "x": 228,
+    "y": 84,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_0_6",
+    "x": 228,
+    "y": 84,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_0_7",
+    "x": 181,
+    "y": 109,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_0_7",
+    "x": 182,
+    "y": 110,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_0_7",
+    "x": 180,
+    "y": 108,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_0_7",
+    "x": 180,
+    "y": 108,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_0_8",
+    "x": 205,
+    "y": 109,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_0_8",
+    "x": 206,
+    "y": 110,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_0_8",
+    "x": 204,
+    "y": 108,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_0_8",
+    "x": 204,
+    "y": 108,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_0_9",
+    "x": 229,
+    "y": 109,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_0_9",
+    "x": 230,
+    "y": 110,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_0_9",
+    "x": 228,
+    "y": 108,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_0_9",
+    "x": 228,
+    "y": 108,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "text",
+    "name": "title_1",
+    "x": 274,
+    "y": 33,
+    "width": 86,
+    "height": 14,
+    "vars": {
+     "text_style": "bold",
+     "text_color": 0,
+     "auto_size": "center",
+     "word_wrap": false,
+     "etching_color": 4282137660,
+     "etching_position": "bottom"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "slot_1",
+    "x": 269,
+    "y": 29,
+    "width": 96,
+    "height": 22,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_1_1",
+    "x": 283,
+    "y": 61,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_1_1",
+    "x": 284,
+    "y": 62,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_1_1",
+    "x": 282,
+    "y": 60,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_1_1",
+    "x": 282,
+    "y": 60,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_1_2",
+    "x": 307,
+    "y": 61,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_1_2",
+    "x": 308,
+    "y": 62,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_1_2",
+    "x": 306,
+    "y": 60,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_1_2",
+    "x": 306,
+    "y": 60,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_1_3",
+    "x": 331,
+    "y": 61,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_1_3",
+    "x": 332,
+    "y": 62,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_1_3",
+    "x": 330,
+    "y": 60,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_1_3",
+    "x": 330,
+    "y": 60,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_1_4",
+    "x": 283,
+    "y": 85,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_1_4",
+    "x": 284,
+    "y": 86,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_1_4",
+    "x": 282,
+    "y": 84,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_1_4",
+    "x": 282,
+    "y": 84,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_1_5",
+    "x": 307,
+    "y": 85,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_1_5",
+    "x": 308,
+    "y": 86,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_1_5",
+    "x": 306,
+    "y": 84,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_1_5",
+    "x": 306,
+    "y": 84,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_1_6",
+    "x": 331,
+    "y": 85,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_1_6",
+    "x": 332,
+    "y": 86,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_1_6",
+    "x": 330,
+    "y": 84,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_1_6",
+    "x": 330,
+    "y": 84,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_1_7",
+    "x": 283,
+    "y": 109,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_1_7",
+    "x": 284,
+    "y": 110,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_1_7",
+    "x": 282,
+    "y": 108,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_1_7",
+    "x": 282,
+    "y": 108,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_1_8",
+    "x": 307,
+    "y": 109,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_1_8",
+    "x": 308,
+    "y": 110,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_1_8",
+    "x": 306,
+    "y": 108,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_1_8",
+    "x": 306,
+    "y": 108,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_1_9",
+    "x": 331,
+    "y": 109,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_1_9",
+    "x": 332,
+    "y": 110,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_1_9",
+    "x": 330,
+    "y": 108,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_1_9",
+    "x": 330,
+    "y": 108,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "text",
+    "name": "title_2",
+    "x": 377,
+    "y": 33,
+    "width": 86,
+    "height": 14,
+    "vars": {
+     "text_style": "bold",
+     "text_color": 0,
+     "auto_size": "center",
+     "word_wrap": false,
+     "etching_color": 4282137660,
+     "etching_position": "bottom"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "slot_2",
+    "x": 372,
+    "y": 29,
+    "width": 96,
+    "height": 22,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_2_1",
+    "x": 386,
+    "y": 61,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_2_1",
+    "x": 387,
+    "y": 62,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_2_1",
+    "x": 385,
+    "y": 60,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_2_1",
+    "x": 385,
+    "y": 60,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_2_2",
+    "x": 410,
+    "y": 61,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_2_2",
+    "x": 411,
+    "y": 62,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_2_2",
+    "x": 409,
+    "y": 60,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_2_2",
+    "x": 409,
+    "y": 60,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_2_3",
+    "x": 434,
+    "y": 61,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_2_3",
+    "x": 435,
+    "y": 62,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_2_3",
+    "x": 433,
+    "y": 60,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_2_3",
+    "x": 433,
+    "y": 60,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_2_4",
+    "x": 386,
+    "y": 85,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_2_4",
+    "x": 387,
+    "y": 86,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_2_4",
+    "x": 385,
+    "y": 84,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_2_4",
+    "x": 385,
+    "y": 84,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_2_5",
+    "x": 410,
+    "y": 85,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_2_5",
+    "x": 411,
+    "y": 86,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_2_5",
+    "x": 409,
+    "y": 84,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_2_5",
+    "x": 409,
+    "y": 84,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_2_6",
+    "x": 434,
+    "y": 85,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_2_6",
+    "x": 435,
+    "y": 86,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_2_6",
+    "x": 433,
+    "y": 84,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_2_6",
+    "x": 433,
+    "y": 84,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_2_7",
+    "x": 386,
+    "y": 109,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_2_7",
+    "x": 387,
+    "y": 110,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_2_7",
+    "x": 385,
+    "y": 108,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_2_7",
+    "x": 385,
+    "y": 108,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_2_8",
+    "x": 410,
+    "y": 109,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_2_8",
+    "x": 411,
+    "y": 110,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_2_8",
+    "x": 409,
+    "y": 108,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_2_8",
+    "x": 409,
+    "y": 108,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_2_9",
+    "x": 434,
+    "y": 109,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_2_9",
+    "x": 435,
+    "y": 110,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_2_9",
+    "x": 433,
+    "y": 108,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_2_9",
+    "x": 433,
+    "y": 108,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "text",
+    "name": "title_3",
+    "x": 479,
+    "y": 33,
+    "width": 86,
+    "height": 14,
+    "vars": {
+     "text_style": "bold",
+     "text_color": 0,
+     "auto_size": "center",
+     "word_wrap": false,
+     "etching_color": 4282137660,
+     "etching_position": "bottom"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "slot_3",
+    "x": 474,
+    "y": 29,
+    "width": 96,
+    "height": 22,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_3_1",
+    "x": 488,
+    "y": 61,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_3_1",
+    "x": 489,
+    "y": 62,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_3_1",
+    "x": 487,
+    "y": 60,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_3_1",
+    "x": 487,
+    "y": 60,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_3_2",
+    "x": 512,
+    "y": 61,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_3_2",
+    "x": 513,
+    "y": 62,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_3_2",
+    "x": 511,
+    "y": 60,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_3_2",
+    "x": 511,
+    "y": 60,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_3_3",
+    "x": 536,
+    "y": 61,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_3_3",
+    "x": 537,
+    "y": 62,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_3_3",
+    "x": 535,
+    "y": 60,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_3_3",
+    "x": 535,
+    "y": 60,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_3_4",
+    "x": 488,
+    "y": 85,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_3_4",
+    "x": 489,
+    "y": 86,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_3_4",
+    "x": 487,
+    "y": 84,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_3_4",
+    "x": 487,
+    "y": 84,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_3_5",
+    "x": 512,
+    "y": 85,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_3_5",
+    "x": 513,
+    "y": 86,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_3_5",
+    "x": 511,
+    "y": 84,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_3_5",
+    "x": 511,
+    "y": 84,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_3_6",
+    "x": 536,
+    "y": 85,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_3_6",
+    "x": 537,
+    "y": 86,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_3_6",
+    "x": 535,
+    "y": 84,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_3_6",
+    "x": 535,
+    "y": 84,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_3_7",
+    "x": 488,
+    "y": 109,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_3_7",
+    "x": 489,
+    "y": 110,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_3_7",
+    "x": 487,
+    "y": 108,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_3_7",
+    "x": 487,
+    "y": 108,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_3_8",
+    "x": 512,
+    "y": 109,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_3_8",
+    "x": 513,
+    "y": 110,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_3_8",
+    "x": 511,
+    "y": 108,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_3_8",
+    "x": 511,
+    "y": 108,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sound_3_9",
+    "x": 536,
+    "y": 109,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "sign_3_9",
+    "x": 537,
+    "y": 110,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "held_3_9",
+    "x": 535,
+    "y": 108,
+    "width": 23,
+    "height": 23,
+    "vars": {
+     "asset_uri": "art/held.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "pick_3_9",
+    "x": 535,
+    "y": 108,
+    "width": 23,
+    "height": 23,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "play_on",
+    "x": 228,
+    "y": 162,
+    "width": 55,
+    "height": 22,
+    "vars": {
+     "asset_uri": "art/play_on.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "play_down",
+    "x": 228,
+    "y": 162,
+    "width": 55,
+    "height": 22,
+    "vars": {
+     "asset_uri": "art/play_down.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "play_off",
+    "x": 228,
+    "y": 162,
+    "width": 55,
+    "height": 22,
+    "vars": {
+     "asset_uri": "art/play_off.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "play",
+    "x": 228,
+    "y": 162,
+    "width": 55,
+    "height": 22,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "stop_on",
+    "x": 288,
+    "y": 162,
+    "width": 55,
+    "height": 22,
+    "vars": {
+     "asset_uri": "art/stop_on.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "stop_down",
+    "x": 288,
+    "y": 162,
+    "width": 55,
+    "height": 22,
+    "vars": {
+     "asset_uri": "art/stop_down.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "stop_off",
+    "x": 288,
+    "y": 162,
+    "width": 55,
+    "height": 22,
+    "vars": {
+     "asset_uri": "art/stop_off.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "stop",
+    "x": 288,
+    "y": 162,
+    "width": 55,
+    "height": 22,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "save_on",
+    "x": 349,
+    "y": 162,
+    "width": 55,
+    "height": 22,
+    "vars": {
+     "asset_uri": "art/save_on.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "save_down",
+    "x": 349,
+    "y": 162,
+    "width": 55,
+    "height": 22,
+    "vars": {
+     "asset_uri": "art/save_down.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "save_off",
+    "x": 349,
+    "y": 162,
+    "width": 55,
+    "height": 22,
+    "vars": {
+     "asset_uri": "art/save_off.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "save",
+    "x": 349,
+    "y": 162,
+    "width": 55,
+    "height": 22,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "open_on",
+    "x": 409,
+    "y": 162,
+    "width": 55,
+    "height": 22,
+    "vars": {
+     "asset_uri": "art/open_on.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "open_down",
+    "x": 409,
+    "y": 162,
+    "width": 55,
+    "height": 22,
+    "vars": {
+     "asset_uri": "art/open_down.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "open_off",
+    "x": 409,
+    "y": 162,
+    "width": 55,
+    "height": 22,
+    "vars": {
+     "asset_uri": "art/open_off.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "open",
+    "x": 409,
+    "y": 162,
+    "width": 55,
+    "height": 22,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "trash_on",
+    "x": 470,
+    "y": 162,
+    "width": 35,
+    "height": 22,
+    "vars": {
+     "asset_uri": "art/trash_on.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "trash_down",
+    "x": 470,
+    "y": 162,
+    "width": 35,
+    "height": 22,
+    "vars": {
+     "asset_uri": "art/trash_down.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "trash_off",
+    "x": 470,
+    "y": 162,
+    "width": 35,
+    "height": 22,
+    "vars": {
+     "asset_uri": "art/trash_off.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "trash",
+    "x": 470,
+    "y": 162,
+    "width": 35,
+    "height": 22,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "left_on",
+    "x": 511,
+    "y": 162,
+    "width": 18,
+    "height": 22,
+    "vars": {
+     "asset_uri": "art/left_on.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "left_down",
+    "x": 511,
+    "y": 162,
+    "width": 18,
+    "height": 22,
+    "vars": {
+     "asset_uri": "art/left_down.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "left_off",
+    "x": 511,
+    "y": 162,
+    "width": 18,
+    "height": 22,
+    "vars": {
+     "asset_uri": "art/left_off.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "left",
+    "x": 511,
+    "y": 162,
+    "width": 18,
+    "height": 22,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "right_on",
+    "x": 531,
+    "y": 162,
+    "width": 18,
+    "height": 22,
+    "vars": {
+     "asset_uri": "art/right_on.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "right_down",
+    "x": 531,
+    "y": 162,
+    "width": 18,
+    "height": 22,
+    "vars": {
+     "asset_uri": "art/right_down.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "right_off",
+    "x": 531,
+    "y": 162,
+    "width": 18,
+    "height": 22,
+    "vars": {
+     "asset_uri": "art/right_off.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "region",
+    "name": "right",
+    "x": 531,
+    "y": 162,
+    "width": 18,
+    "height": 22,
+    "vars": {},
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_0_0",
+    "x": 37,
+    "y": 193,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_0_0",
+    "x": 38,
+    "y": 194,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_0_1",
+    "x": 59,
+    "y": 193,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_0_1",
+    "x": 60,
+    "y": 194,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_0_2",
+    "x": 81,
+    "y": 193,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_0_2",
+    "x": 82,
+    "y": 194,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_0_3",
+    "x": 103,
+    "y": 193,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_0_3",
+    "x": 104,
+    "y": 194,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_0_4",
+    "x": 125,
+    "y": 193,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_0_4",
+    "x": 126,
+    "y": 194,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_0_5",
+    "x": 147,
+    "y": 193,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_0_5",
+    "x": 148,
+    "y": 194,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_0_6",
+    "x": 169,
+    "y": 193,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_0_6",
+    "x": 170,
+    "y": 194,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_0_7",
+    "x": 191,
+    "y": 193,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_0_7",
+    "x": 192,
+    "y": 194,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_0_8",
+    "x": 213,
+    "y": 193,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_0_8",
+    "x": 214,
+    "y": 194,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_0_9",
+    "x": 235,
+    "y": 193,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_0_9",
+    "x": 236,
+    "y": 194,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_0_10",
+    "x": 257,
+    "y": 193,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_0_10",
+    "x": 258,
+    "y": 194,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_0_11",
+    "x": 279,
+    "y": 193,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_0_11",
+    "x": 280,
+    "y": 194,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_0_12",
+    "x": 301,
+    "y": 193,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_0_12",
+    "x": 302,
+    "y": 194,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_0_13",
+    "x": 323,
+    "y": 193,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_0_13",
+    "x": 324,
+    "y": 194,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_0_14",
+    "x": 345,
+    "y": 193,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_0_14",
+    "x": 346,
+    "y": 194,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_0_15",
+    "x": 367,
+    "y": 193,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_0_15",
+    "x": 368,
+    "y": 194,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_0_16",
+    "x": 389,
+    "y": 193,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_0_16",
+    "x": 390,
+    "y": 194,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_0_17",
+    "x": 411,
+    "y": 193,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_0_17",
+    "x": 412,
+    "y": 194,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_0_18",
+    "x": 433,
+    "y": 193,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_0_18",
+    "x": 434,
+    "y": 194,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_0_19",
+    "x": 455,
+    "y": 193,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_0_19",
+    "x": 456,
+    "y": 194,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_0_20",
+    "x": 477,
+    "y": 193,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_0_20",
+    "x": 478,
+    "y": 194,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_0_21",
+    "x": 499,
+    "y": 193,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_0_21",
+    "x": 500,
+    "y": 194,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_0_22",
+    "x": 521,
+    "y": 193,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_0_22",
+    "x": 522,
+    "y": 194,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_0_23",
+    "x": 543,
+    "y": 193,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_0_23",
+    "x": 544,
+    "y": 194,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_1_0",
+    "x": 37,
+    "y": 220,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_1_0",
+    "x": 38,
+    "y": 221,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_1_1",
+    "x": 59,
+    "y": 220,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_1_1",
+    "x": 60,
+    "y": 221,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_1_2",
+    "x": 81,
+    "y": 220,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_1_2",
+    "x": 82,
+    "y": 221,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_1_3",
+    "x": 103,
+    "y": 220,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_1_3",
+    "x": 104,
+    "y": 221,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_1_4",
+    "x": 125,
+    "y": 220,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_1_4",
+    "x": 126,
+    "y": 221,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_1_5",
+    "x": 147,
+    "y": 220,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_1_5",
+    "x": 148,
+    "y": 221,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_1_6",
+    "x": 169,
+    "y": 220,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_1_6",
+    "x": 170,
+    "y": 221,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_1_7",
+    "x": 191,
+    "y": 220,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_1_7",
+    "x": 192,
+    "y": 221,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_1_8",
+    "x": 213,
+    "y": 220,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_1_8",
+    "x": 214,
+    "y": 221,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_1_9",
+    "x": 235,
+    "y": 220,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_1_9",
+    "x": 236,
+    "y": 221,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_1_10",
+    "x": 257,
+    "y": 220,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_1_10",
+    "x": 258,
+    "y": 221,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_1_11",
+    "x": 279,
+    "y": 220,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_1_11",
+    "x": 280,
+    "y": 221,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_1_12",
+    "x": 301,
+    "y": 220,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_1_12",
+    "x": 302,
+    "y": 221,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_1_13",
+    "x": 323,
+    "y": 220,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_1_13",
+    "x": 324,
+    "y": 221,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_1_14",
+    "x": 345,
+    "y": 220,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_1_14",
+    "x": 346,
+    "y": 221,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_1_15",
+    "x": 367,
+    "y": 220,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_1_15",
+    "x": 368,
+    "y": 221,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_1_16",
+    "x": 389,
+    "y": 220,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_1_16",
+    "x": 390,
+    "y": 221,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_1_17",
+    "x": 411,
+    "y": 220,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_1_17",
+    "x": 412,
+    "y": 221,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_1_18",
+    "x": 433,
+    "y": 220,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_1_18",
+    "x": 434,
+    "y": 221,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_1_19",
+    "x": 455,
+    "y": 220,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_1_19",
+    "x": 456,
+    "y": 221,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_1_20",
+    "x": 477,
+    "y": 220,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_1_20",
+    "x": 478,
+    "y": 221,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_1_21",
+    "x": 499,
+    "y": 220,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_1_21",
+    "x": 500,
+    "y": 221,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_1_22",
+    "x": 521,
+    "y": 220,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_1_22",
+    "x": 522,
+    "y": 221,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_1_23",
+    "x": 543,
+    "y": 220,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_1_23",
+    "x": 544,
+    "y": 221,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_2_0",
+    "x": 37,
+    "y": 247,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_2_0",
+    "x": 38,
+    "y": 248,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_2_1",
+    "x": 59,
+    "y": 247,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_2_1",
+    "x": 60,
+    "y": 248,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_2_2",
+    "x": 81,
+    "y": 247,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_2_2",
+    "x": 82,
+    "y": 248,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_2_3",
+    "x": 103,
+    "y": 247,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_2_3",
+    "x": 104,
+    "y": 248,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_2_4",
+    "x": 125,
+    "y": 247,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_2_4",
+    "x": 126,
+    "y": 248,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_2_5",
+    "x": 147,
+    "y": 247,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_2_5",
+    "x": 148,
+    "y": 248,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_2_6",
+    "x": 169,
+    "y": 247,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_2_6",
+    "x": 170,
+    "y": 248,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_2_7",
+    "x": 191,
+    "y": 247,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_2_7",
+    "x": 192,
+    "y": 248,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_2_8",
+    "x": 213,
+    "y": 247,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_2_8",
+    "x": 214,
+    "y": 248,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_2_9",
+    "x": 235,
+    "y": 247,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_2_9",
+    "x": 236,
+    "y": 248,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_2_10",
+    "x": 257,
+    "y": 247,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_2_10",
+    "x": 258,
+    "y": 248,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_2_11",
+    "x": 279,
+    "y": 247,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_2_11",
+    "x": 280,
+    "y": 248,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_2_12",
+    "x": 301,
+    "y": 247,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_2_12",
+    "x": 302,
+    "y": 248,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_2_13",
+    "x": 323,
+    "y": 247,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_2_13",
+    "x": 324,
+    "y": 248,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_2_14",
+    "x": 345,
+    "y": 247,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_2_14",
+    "x": 346,
+    "y": 248,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_2_15",
+    "x": 367,
+    "y": 247,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_2_15",
+    "x": 368,
+    "y": 248,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_2_16",
+    "x": 389,
+    "y": 247,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_2_16",
+    "x": 390,
+    "y": 248,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_2_17",
+    "x": 411,
+    "y": 247,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_2_17",
+    "x": 412,
+    "y": 248,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_2_18",
+    "x": 433,
+    "y": 247,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_2_18",
+    "x": 434,
+    "y": 248,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_2_19",
+    "x": 455,
+    "y": 247,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_2_19",
+    "x": 456,
+    "y": 248,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_2_20",
+    "x": 477,
+    "y": 247,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_2_20",
+    "x": 478,
+    "y": 248,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_2_21",
+    "x": 499,
+    "y": 247,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_2_21",
+    "x": 500,
+    "y": 248,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_2_22",
+    "x": 521,
+    "y": 247,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_2_22",
+    "x": 522,
+    "y": 248,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_2_23",
+    "x": 543,
+    "y": 247,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_2_23",
+    "x": 544,
+    "y": 248,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_3_0",
+    "x": 37,
+    "y": 274,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_3_0",
+    "x": 38,
+    "y": 275,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_3_1",
+    "x": 59,
+    "y": 274,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_3_1",
+    "x": 60,
+    "y": 275,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_3_2",
+    "x": 81,
+    "y": 274,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_3_2",
+    "x": 82,
+    "y": 275,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_3_3",
+    "x": 103,
+    "y": 274,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_3_3",
+    "x": 104,
+    "y": 275,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_3_4",
+    "x": 125,
+    "y": 274,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_3_4",
+    "x": 126,
+    "y": 275,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_3_5",
+    "x": 147,
+    "y": 274,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_3_5",
+    "x": 148,
+    "y": 275,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_3_6",
+    "x": 169,
+    "y": 274,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_3_6",
+    "x": 170,
+    "y": 275,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_3_7",
+    "x": 191,
+    "y": 274,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_3_7",
+    "x": 192,
+    "y": 275,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_3_8",
+    "x": 213,
+    "y": 274,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_3_8",
+    "x": 214,
+    "y": 275,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_3_9",
+    "x": 235,
+    "y": 274,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_3_9",
+    "x": 236,
+    "y": 275,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_3_10",
+    "x": 257,
+    "y": 274,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_3_10",
+    "x": 258,
+    "y": 275,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_3_11",
+    "x": 279,
+    "y": 274,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_3_11",
+    "x": 280,
+    "y": 275,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_3_12",
+    "x": 301,
+    "y": 274,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_3_12",
+    "x": 302,
+    "y": 275,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_3_13",
+    "x": 323,
+    "y": 274,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_3_13",
+    "x": 324,
+    "y": 275,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_3_14",
+    "x": 345,
+    "y": 274,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_3_14",
+    "x": 346,
+    "y": 275,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_3_15",
+    "x": 367,
+    "y": 274,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_3_15",
+    "x": 368,
+    "y": 275,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_3_16",
+    "x": 389,
+    "y": 274,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_3_16",
+    "x": 390,
+    "y": 275,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_3_17",
+    "x": 411,
+    "y": 274,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_3_17",
+    "x": 412,
+    "y": 275,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_3_18",
+    "x": 433,
+    "y": 274,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_3_18",
+    "x": 434,
+    "y": 275,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_3_19",
+    "x": 455,
+    "y": 274,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_3_19",
+    "x": 456,
+    "y": 275,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_3_20",
+    "x": 477,
+    "y": 274,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_3_20",
+    "x": 478,
+    "y": 275,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_3_21",
+    "x": 499,
+    "y": 274,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_3_21",
+    "x": 500,
+    "y": 275,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_3_22",
+    "x": 521,
+    "y": 274,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_3_22",
+    "x": 522,
+    "y": 275,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "tile_3_23",
+    "x": 543,
+    "y": 274,
+    "width": 21,
+    "height": 21,
+    "vars": {
+     "asset_uri": "art/tile.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "mark_3_23",
+    "x": 544,
+    "y": 275,
+    "width": 19,
+    "height": 19,
+    "vars": {
+     "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_0_0",
+    "x": 55,
+    "y": 198,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_0_1",
+    "x": 77,
+    "y": 198,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_0_2",
+    "x": 99,
+    "y": 198,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_0_3",
+    "x": 121,
+    "y": 198,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_0_4",
+    "x": 143,
+    "y": 198,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_0_5",
+    "x": 165,
+    "y": 198,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_0_6",
+    "x": 187,
+    "y": 198,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_0_7",
+    "x": 209,
+    "y": 198,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_0_8",
+    "x": 231,
+    "y": 198,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_0_9",
+    "x": 253,
+    "y": 198,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_0_10",
+    "x": 275,
+    "y": 198,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_0_11",
+    "x": 297,
+    "y": 198,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_0_12",
+    "x": 319,
+    "y": 198,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_0_13",
+    "x": 341,
+    "y": 198,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_0_14",
+    "x": 363,
+    "y": 198,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_0_15",
+    "x": 385,
+    "y": 198,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_0_16",
+    "x": 407,
+    "y": 198,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_0_17",
+    "x": 429,
+    "y": 198,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_0_18",
+    "x": 451,
+    "y": 198,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_0_19",
+    "x": 473,
+    "y": 198,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_0_20",
+    "x": 495,
+    "y": 198,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_0_21",
+    "x": 517,
+    "y": 198,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_0_22",
+    "x": 539,
+    "y": 198,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_1_0",
+    "x": 55,
+    "y": 225,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_1_1",
+    "x": 77,
+    "y": 225,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_1_2",
+    "x": 99,
+    "y": 225,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_1_3",
+    "x": 121,
+    "y": 225,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_1_4",
+    "x": 143,
+    "y": 225,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_1_5",
+    "x": 165,
+    "y": 225,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_1_6",
+    "x": 187,
+    "y": 225,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_1_7",
+    "x": 209,
+    "y": 225,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_1_8",
+    "x": 231,
+    "y": 225,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_1_9",
+    "x": 253,
+    "y": 225,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_1_10",
+    "x": 275,
+    "y": 225,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_1_11",
+    "x": 297,
+    "y": 225,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_1_12",
+    "x": 319,
+    "y": 225,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_1_13",
+    "x": 341,
+    "y": 225,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_1_14",
+    "x": 363,
+    "y": 225,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_1_15",
+    "x": 385,
+    "y": 225,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_1_16",
+    "x": 407,
+    "y": 225,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_1_17",
+    "x": 429,
+    "y": 225,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_1_18",
+    "x": 451,
+    "y": 225,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_1_19",
+    "x": 473,
+    "y": 225,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_1_20",
+    "x": 495,
+    "y": 225,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_1_21",
+    "x": 517,
+    "y": 225,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_1_22",
+    "x": 539,
+    "y": 225,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_2_0",
+    "x": 55,
+    "y": 252,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_2_1",
+    "x": 77,
+    "y": 252,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_2_2",
+    "x": 99,
+    "y": 252,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_2_3",
+    "x": 121,
+    "y": 252,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_2_4",
+    "x": 143,
+    "y": 252,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_2_5",
+    "x": 165,
+    "y": 252,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_2_6",
+    "x": 187,
+    "y": 252,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_2_7",
+    "x": 209,
+    "y": 252,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_2_8",
+    "x": 231,
+    "y": 252,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_2_9",
+    "x": 253,
+    "y": 252,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_2_10",
+    "x": 275,
+    "y": 252,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_2_11",
+    "x": 297,
+    "y": 252,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_2_12",
+    "x": 319,
+    "y": 252,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_2_13",
+    "x": 341,
+    "y": 252,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_2_14",
+    "x": 363,
+    "y": 252,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_2_15",
+    "x": 385,
+    "y": 252,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_2_16",
+    "x": 407,
+    "y": 252,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_2_17",
+    "x": 429,
+    "y": 252,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_2_18",
+    "x": 451,
+    "y": 252,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_2_19",
+    "x": 473,
+    "y": 252,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_2_20",
+    "x": 495,
+    "y": 252,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_2_21",
+    "x": 517,
+    "y": 252,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_2_22",
+    "x": 539,
+    "y": 252,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_3_0",
+    "x": 55,
+    "y": 279,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_3_1",
+    "x": 77,
+    "y": 279,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_3_2",
+    "x": 99,
+    "y": 279,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_3_3",
+    "x": 121,
+    "y": 279,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_3_4",
+    "x": 143,
+    "y": 279,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_3_5",
+    "x": 165,
+    "y": 279,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_3_6",
+    "x": 187,
+    "y": 279,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_3_7",
+    "x": 209,
+    "y": 279,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_3_8",
+    "x": 231,
+    "y": 279,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_3_9",
+    "x": 253,
+    "y": 279,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_3_10",
+    "x": 275,
+    "y": 279,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_3_11",
+    "x": 297,
+    "y": 279,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_3_12",
+    "x": 319,
+    "y": 279,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_3_13",
+    "x": 341,
+    "y": 279,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_3_14",
+    "x": 363,
+    "y": 279,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_3_15",
+    "x": 385,
+    "y": 279,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_3_16",
+    "x": 407,
+    "y": 279,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_3_17",
+    "x": 429,
+    "y": 279,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_3_18",
+    "x": 451,
+    "y": 279,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_3_19",
+    "x": 473,
+    "y": 279,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_3_20",
+    "x": 495,
+    "y": 279,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_3_21",
+    "x": 517,
+    "y": 279,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "static_bitmap",
+    "name": "join_3_22",
+    "x": 539,
+    "y": 279,
+    "width": 7,
+    "height": 11,
+    "vars": {
+     "asset_uri": "art/join.png"
+    },
+    "children": []
+   },
+   {
+    "tag": "text",
+    "name": "time_0",
+    "x": 117,
+    "y": 299,
+    "width": 60,
+    "height": 14,
+    "vars": {
+     "text_style": "regular",
+     "text_color": 10601674,
+     "auto_size": "center",
+     "word_wrap": false
+    },
+    "children": []
+   },
+   {
+    "tag": "text",
+    "name": "time_1",
+    "x": 227,
+    "y": 299,
+    "width": 60,
+    "height": 14,
+    "vars": {
+     "text_style": "regular",
+     "text_color": 10601674,
+     "auto_size": "center",
+     "word_wrap": false
+    },
+    "children": []
+   },
+   {
+    "tag": "text",
+    "name": "time_2",
+    "x": 337,
+    "y": 299,
+    "width": 60,
+    "height": 14,
+    "vars": {
+     "text_style": "regular",
+     "text_color": 10601674,
+     "auto_size": "center",
+     "word_wrap": false
+    },
+    "children": []
+   },
+   {
+    "tag": "text",
+    "name": "time_3",
+    "x": 447,
+    "y": 299,
+    "width": 60,
+    "height": 14,
+    "vars": {
+     "text_style": "regular",
+     "text_color": 10601674,
+     "auto_size": "center",
+     "word_wrap": false
+    },
+    "children": []
+   }
+  ]
+ }
+}

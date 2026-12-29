@@ -1,0 +1,20 @@
+{
+ "title": "Trax Editor",
+ "template": {
+  "name": "timeline",
+  "width": 537,
+  "height": 119,
+  "elements": [
+   {
+    "tag": "region",
+    "name": "timeline",
+    "x": 0,
+    "y": 0,
+    "width": 537,
+    "height": 119,
+    "vars": {},
+    "children": []
+   }
+  ]
+ }
+}

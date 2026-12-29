@@ -1,0 +1,26 @@
+{
+    "name": "trax-plugin",
+    "version": "0.1.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "node tools/dev.mjs dev",
+        "build": "node tools/dev.mjs build",
+        "check": "node tools/dev.mjs check",
+        "package": "node tools/dev.mjs package",
+        "test": "node tools/dev.mjs test",
+        "make": "node tools/make.mjs",
+        "clean-sample": "node tools/clean-sample.mjs",
+        "ai": "node tools/ai.mjs install",
+        "ai:update": "node tools/ai.mjs update",
+        "ai:rule": "node tools/ai.mjs rule",
+        "mcp:inspect": "node tools/mcp-inspect.mjs",
+        "typecheck": "tsc -p client/tsconfig.json"
+    },
+    "devDependencies": {
+        "@nitrodevco/client-module-sdk": "file:../nitro-next/packages/client-module-sdk",
+        "@types/node": "^22.0.0",
+        "@types/react": "^19.2.0",
+        "typescript": "^5.9.3"
+    }
+}

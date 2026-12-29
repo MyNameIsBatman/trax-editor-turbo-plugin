@@ -1,0 +1,1763 @@
+{
+ "title": "Trax Editor",
+ "template": {
+  "name": "modern",
+  "width": 706,
+  "height": 492,
+  "elements": [
+   {
+    "tag": "container",
+    "name": "header",
+    "x": 1,
+    "y": 0,
+    "width": 704,
+    "height": 62,
+    "vars": {},
+    "children": [
+     {
+      "tag": "container",
+      "name": "header_back",
+      "x": 2,
+      "y": 2,
+      "width": 700,
+      "height": 58,
+      "vars": {},
+      "children": [
+       {
+        "tag": "static_bitmap",
+        "name": "pattern",
+        "x": 0,
+        "y": 0,
+        "width": 700,
+        "height": 58,
+        "vars": {
+         "asset_uri": "art/modern_pattern.png"
+        },
+        "children": []
+       }
+      ],
+      "style": "3",
+      "background": true,
+      "color": 4280504417
+     },
+     {
+      "tag": "text",
+      "name": "heading",
+      "x": 16,
+      "y": 9,
+      "width": 322,
+      "height": 24,
+      "vars": {
+       "text_color": 16777215,
+       "auto_size": "none",
+       "bold": true,
+       "font_size": 17
+      },
+      "children": [],
+      "style": "3"
+     },
+     {
+      "tag": "text",
+      "name": "hint",
+      "x": 16,
+      "y": 34,
+      "width": 424,
+      "height": 18,
+      "vars": {
+       "text_color": 15398133,
+       "auto_size": "none"
+      },
+      "children": [],
+      "style": "3"
+     },
+     {
+      "tag": "button",
+      "name": "switch",
+      "x": 344,
+      "y": 17,
+      "width": 112,
+      "height": 27,
+      "vars": {
+       "text_style": "button_shiny_regular"
+      },
+      "children": [],
+      "style": "3",
+      "limits": [
+       112,
+       112,
+       null,
+       null
+      ],
+      "params": {
+       "events": [
+        "input"
+       ]
+      }
+     },
+     {
+      "tag": "button",
+      "name": "songs_open",
+      "x": 464,
+      "y": 17,
+      "width": 126,
+      "height": 27,
+      "vars": {
+       "text_style": "button_shiny_regular"
+      },
+      "children": [],
+      "style": "3",
+      "limits": [
+       126,
+       126,
+       null,
+       null
+      ],
+      "params": {
+       "events": [
+        "input"
+       ]
+      }
+     },
+     {
+      "tag": "button",
+      "name": "save",
+      "x": 598,
+      "y": 17,
+      "width": 92,
+      "height": 27,
+      "vars": {
+       "text_style": "button_shiny_regular_white"
+      },
+      "children": [],
+      "style": "3",
+      "color": 4282879015,
+      "limits": [
+       92,
+       92,
+       null,
+       null
+      ],
+      "params": {
+       "events": [
+        "input"
+       ]
+      }
+     },
+     {
+      "tag": "button",
+      "name": "songs_close",
+      "x": 450,
+      "y": 17,
+      "width": 126,
+      "height": 27,
+      "vars": {
+       "text_style": "button_shiny_regular"
+      },
+      "children": [],
+      "style": "3",
+      "limits": [
+       126,
+       126,
+       null,
+       null
+      ],
+      "params": {
+       "events": [
+        "input"
+       ]
+      }
+     },
+     {
+      "tag": "button",
+      "name": "new",
+      "x": 584,
+      "y": 17,
+      "width": 106,
+      "height": 27,
+      "vars": {
+       "text_style": "button_shiny_regular_white"
+      },
+      "children": [],
+      "style": "3",
+      "color": 4282879015,
+      "limits": [
+       106,
+       106,
+       null,
+       null
+      ],
+      "params": {
+       "events": [
+        "input"
+       ]
+      }
+     }
+    ],
+    "style": "3",
+    "background": true,
+    "color": 4282937217
+   },
+   {
+    "tag": "container",
+    "name": "compose",
+    "x": 0,
+    "y": 0,
+    "width": 706,
+    "height": 492,
+    "vars": {},
+    "children": [
+     {
+      "tag": "border",
+      "name": "packs_panel",
+      "x": 13,
+      "y": 73,
+      "width": 186,
+      "height": 216,
+      "vars": {},
+      "children": [
+       {
+        "tag": "text",
+        "name": "packs_heading",
+        "x": 10,
+        "y": 7,
+        "width": 166,
+        "height": 18,
+        "vars": {
+         "text_color": 5592652,
+         "auto_size": "none",
+         "bold": true
+        },
+        "children": [],
+        "style": "3"
+       },
+       {
+        "tag": "scrollable_itemlist_vertical",
+        "name": "packs",
+        "x": 7,
+        "y": 29,
+        "width": 170,
+        "height": 177,
+        "vars": {
+         "spacing": 3
+        },
+        "children": [],
+        "style": "100"
+       },
+       {
+        "tag": "text",
+        "name": "packs_empty",
+        "x": 12,
+        "y": 90,
+        "width": 162,
+        "height": 40,
+        "vars": {
+         "text_color": 6579802,
+         "auto_size": "center",
+         "word_wrap": true,
+         "multiline": true
+        },
+        "children": [],
+        "style": "3"
+       }
+      ],
+      "style": "109",
+      "color": 4293125341
+     },
+     {
+      "tag": "border",
+      "name": "machine_panel",
+      "x": 208,
+      "y": 73,
+      "width": 485,
+      "height": 216,
+      "vars": {},
+      "children": [
+       {
+        "tag": "text",
+        "name": "machine_heading",
+        "x": 10,
+        "y": 7,
+        "width": 200,
+        "height": 18,
+        "vars": {
+         "text_color": 5592652,
+         "auto_size": "none",
+         "bold": true
+        },
+        "children": [],
+        "style": "3"
+       },
+       {
+        "tag": "text",
+        "name": "machine_count",
+        "x": 275,
+        "y": 7,
+        "width": 200,
+        "height": 18,
+        "vars": {
+         "text_color": 6579543,
+         "auto_size": "right"
+        },
+        "children": [],
+        "style": "3"
+       },
+       {
+        "tag": "scrollable_itemlist_vertical",
+        "name": "machine",
+        "x": 7,
+        "y": 29,
+        "width": 469,
+        "height": 177,
+        "vars": {
+         "spacing": 3
+        },
+        "children": [],
+        "style": "100"
+       },
+       {
+        "tag": "text",
+        "name": "machine_empty",
+        "x": 20,
+        "y": 100,
+        "width": 445,
+        "height": 18,
+        "vars": {
+         "text_color": 6579802,
+         "auto_size": "center"
+        },
+        "children": [],
+        "style": "3"
+       }
+      ],
+      "style": "109",
+      "color": 4292270030
+     },
+     {
+      "tag": "border",
+      "name": "timeline_panel",
+      "x": 13,
+      "y": 298,
+      "width": 680,
+      "height": 185,
+      "vars": {},
+      "children": [
+       {
+        "tag": "button",
+        "name": "play",
+        "x": 9,
+        "y": 7,
+        "width": 92,
+        "height": 27,
+        "vars": {
+         "text_style": "button_shiny_regular_white"
+        },
+        "children": [],
+        "style": "3",
+        "color": 4282879015,
+        "limits": [
+         92,
+         92,
+         null,
+         null
+        ],
+        "params": {
+         "events": [
+          "input"
+         ]
+        }
+       },
+       {
+        "tag": "button",
+        "name": "stop",
+        "x": 9,
+        "y": 7,
+        "width": 92,
+        "height": 27,
+        "vars": {
+         "text_style": "button_shiny_regular"
+        },
+        "children": [],
+        "style": "3",
+        "limits": [
+         92,
+         92,
+         null,
+         null
+        ],
+        "params": {
+         "events": [
+          "input"
+         ]
+        }
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "play_icon",
+        "x": 22,
+        "y": 16,
+        "width": 7,
+        "height": 8,
+        "vars": {
+         "asset_uri": "art/modern_play.png",
+         "stretched_x": false,
+         "stretched_y": false
+        },
+        "children": []
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "stop_icon",
+        "x": 21,
+        "y": 16,
+        "width": 8,
+        "height": 8,
+        "vars": {
+         "asset_uri": "art/modern_stop.png",
+         "stretched_x": false,
+         "stretched_y": false
+        },
+        "children": []
+       },
+       {
+        "tag": "text",
+        "name": "now",
+        "x": 113,
+        "y": 12,
+        "width": 34,
+        "height": 18,
+        "vars": {
+         "text_color": 2368799,
+         "auto_size": "none",
+         "bold": true
+        },
+        "children": [],
+        "style": "3"
+       },
+       {
+        "tag": "text",
+        "name": "length",
+        "x": 147,
+        "y": 12,
+        "width": 66,
+        "height": 18,
+        "vars": {
+         "text_color": 6908512,
+         "auto_size": "none"
+        },
+        "children": [],
+        "style": "3"
+       },
+       {
+        "tag": "text",
+        "name": "status",
+        "x": 216,
+        "y": 12,
+        "width": 336,
+        "height": 18,
+        "vars": {
+         "text_color": 5329482,
+         "auto_size": "center"
+        },
+        "children": [],
+        "style": "3"
+       },
+       {
+        "tag": "button",
+        "name": "trash",
+        "x": 567,
+        "y": 7,
+        "width": 104,
+        "height": 27,
+        "vars": {
+         "text_style": "button_shiny_regular"
+        },
+        "children": [],
+        "style": "3",
+        "limits": [
+         104,
+         104,
+         null,
+         null
+        ],
+        "params": {
+         "events": [
+          "input"
+         ]
+        }
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "ruler",
+        "x": 9,
+        "y": 41,
+        "width": 660,
+        "height": 16,
+        "vars": {
+         "asset_uri": "art/modern_ruler.png"
+        },
+        "children": []
+       },
+       {
+        "tag": "container",
+        "name": "times",
+        "x": 9,
+        "y": 38,
+        "width": 660,
+        "height": 16,
+        "vars": {},
+        "children": [],
+        "style": "3"
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "grid_edge",
+        "x": 8,
+        "y": 56,
+        "width": 662,
+        "height": 110,
+        "vars": {
+         "asset_uri": "art/modern_edge.png"
+        },
+        "children": []
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "grid",
+        "x": 9,
+        "y": 57,
+        "width": 660,
+        "height": 108,
+        "vars": {
+         "asset_uri": "art/modern_grid.png"
+        },
+        "children": []
+       },
+       {
+        "tag": "container",
+        "name": "needles",
+        "x": 9,
+        "y": 51,
+        "width": 660,
+        "height": 114,
+        "vars": {},
+        "children": [],
+        "style": "3"
+       },
+       {
+        "tag": "container",
+        "name": "blocks",
+        "x": 9,
+        "y": 57,
+        "width": 660,
+        "height": 108,
+        "vars": {},
+        "children": [],
+        "style": "3"
+       },
+       {
+        "tag": "region",
+        "name": "timeline",
+        "x": 9,
+        "y": 41,
+        "width": 660,
+        "height": 124,
+        "vars": {},
+        "children": [],
+        "params": {
+         "events": [
+          "input"
+         ]
+        }
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "track_art",
+        "x": 9,
+        "y": 171,
+        "width": 660,
+        "height": 9,
+        "vars": {
+         "asset_uri": "art/modern_track.png"
+        },
+        "children": []
+       },
+       {
+        "tag": "region",
+        "name": "track",
+        "x": 9,
+        "y": 171,
+        "width": 660,
+        "height": 9,
+        "vars": {},
+        "children": [],
+        "params": {
+         "events": [
+          "input"
+         ]
+        }
+       },
+       {
+        "tag": "container",
+        "name": "lifts",
+        "x": 9,
+        "y": 171,
+        "width": 660,
+        "height": 9,
+        "vars": {},
+        "children": [],
+        "style": "3"
+       }
+      ],
+      "style": "109",
+      "color": 4293125341
+     }
+    ],
+    "style": "3"
+   },
+   {
+    "tag": "container",
+    "name": "songs",
+    "x": 0,
+    "y": 0,
+    "width": 706,
+    "height": 492,
+    "vars": {},
+    "children": [
+     {
+      "tag": "border",
+      "name": "songs_panel",
+      "x": 13,
+      "y": 73,
+      "width": 680,
+      "height": 409,
+      "vars": {},
+      "children": [
+       {
+        "tag": "scrollable_itemlist_vertical",
+        "name": "songs_list",
+        "x": 7,
+        "y": 7,
+        "width": 664,
+        "height": 395,
+        "vars": {
+         "spacing": 7
+        },
+        "children": [],
+        "style": "100"
+       },
+       {
+        "tag": "text",
+        "name": "songs_empty",
+        "x": 20,
+        "y": 190,
+        "width": 640,
+        "height": 18,
+        "vars": {
+         "text_color": 6579802,
+         "auto_size": "center"
+        },
+        "children": [],
+        "style": "3"
+       }
+      ],
+      "style": "109",
+      "color": 4292270030
+     }
+    ],
+    "style": "3",
+    "hidden": true
+   },
+   {
+    "tag": "container",
+    "name": "parts",
+    "x": 0,
+    "y": 0,
+    "width": 706,
+    "height": 492,
+    "vars": {},
+    "children": [
+     {
+      "tag": "region",
+      "name": "pack",
+      "x": 0,
+      "y": 0,
+      "width": 158,
+      "height": 33,
+      "vars": {},
+      "children": [
+       {
+        "tag": "border",
+        "name": "pack_back",
+        "x": 0,
+        "y": 0,
+        "width": 158,
+        "height": 33,
+        "vars": {},
+        "children": [],
+        "style": "109",
+        "color": 4294375152,
+        "params": {
+         "scale": [
+          "stretch",
+          "fixed"
+         ]
+        }
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "pack_icon",
+        "x": 4,
+        "y": 2,
+        "width": 29,
+        "height": 29,
+        "vars": {
+         "asset_uri": "",
+         "stretched_x": false,
+         "stretched_y": false
+        },
+        "children": []
+       },
+       {
+        "tag": "text",
+        "name": "pack_name",
+        "x": 40,
+        "y": 8,
+        "width": 94,
+        "height": 18,
+        "vars": {
+         "text_color": 4539966,
+         "auto_size": "none"
+        },
+        "children": [],
+        "style": "3",
+        "params": {
+         "scale": [
+          "stretch",
+          "fixed"
+         ]
+        }
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "pack_add",
+        "x": 137,
+        "y": 8,
+        "width": 15,
+        "height": 16,
+        "vars": {
+         "asset_uri": "habbo-window-manager-com-wired_add",
+         "stretched_x": false,
+         "stretched_y": false
+        },
+        "children": [],
+        "params": {
+         "scale": [
+          "move",
+          "fixed"
+         ]
+        }
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "pack_in",
+        "x": 139,
+        "y": 12,
+        "width": 11,
+        "height": 9,
+        "vars": {
+         "asset_uri": "art/modern_check.png",
+         "stretched_x": false,
+         "stretched_y": false
+        },
+        "children": [],
+        "params": {
+         "scale": [
+          "move",
+          "fixed"
+         ]
+        }
+       }
+      ],
+      "style": "3",
+      "params": {
+       "events": [
+        "input"
+       ]
+      }
+     },
+     {
+      "tag": "border",
+      "name": "cartridge",
+      "x": 0,
+      "y": 0,
+      "width": 457,
+      "height": 33,
+      "vars": {},
+      "children": [
+       {
+        "tag": "static_bitmap",
+        "name": "cartridge_icon",
+        "x": 5,
+        "y": 2,
+        "width": 29,
+        "height": 29,
+        "vars": {
+         "asset_uri": "",
+         "stretched_x": false,
+         "stretched_y": false
+        },
+        "children": []
+       },
+       {
+        "tag": "text",
+        "name": "cartridge_name",
+        "x": 42,
+        "y": 8,
+        "width": 94,
+        "height": 18,
+        "vars": {
+         "text_color": 2368799,
+         "auto_size": "none",
+         "bold": true
+        },
+        "children": [],
+        "style": "3"
+       },
+       {
+        "tag": "region",
+        "name": "cartridge_label",
+        "x": 5,
+        "y": 2,
+        "width": 130,
+        "height": 29,
+        "vars": {},
+        "children": [],
+        "params": {
+         "events": [
+          "input"
+         ]
+        }
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "ring_1",
+        "x": 138,
+        "y": 2,
+        "width": 29,
+        "height": 29,
+        "vars": {
+         "asset_uri": "art/modern_ring.png"
+        },
+        "children": []
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "sound_1",
+        "x": 142,
+        "y": 6,
+        "width": 21,
+        "height": 21,
+        "vars": {
+         "asset_uri": "art/tile.png"
+        },
+        "children": []
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "sign_1",
+        "x": 143,
+        "y": 7,
+        "width": 19,
+        "height": 19,
+        "vars": {
+         "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+        },
+        "children": []
+       },
+       {
+        "tag": "region",
+        "name": "pick_1",
+        "x": 140,
+        "y": 4,
+        "width": 25,
+        "height": 25,
+        "vars": {},
+        "children": [],
+        "params": {
+         "events": [
+          "input"
+         ]
+        }
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "ring_2",
+        "x": 169,
+        "y": 2,
+        "width": 29,
+        "height": 29,
+        "vars": {
+         "asset_uri": "art/modern_ring.png"
+        },
+        "children": []
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "sound_2",
+        "x": 173,
+        "y": 6,
+        "width": 21,
+        "height": 21,
+        "vars": {
+         "asset_uri": "art/tile.png"
+        },
+        "children": []
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "sign_2",
+        "x": 174,
+        "y": 7,
+        "width": 19,
+        "height": 19,
+        "vars": {
+         "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+        },
+        "children": []
+       },
+       {
+        "tag": "region",
+        "name": "pick_2",
+        "x": 171,
+        "y": 4,
+        "width": 25,
+        "height": 25,
+        "vars": {},
+        "children": [],
+        "params": {
+         "events": [
+          "input"
+         ]
+        }
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "ring_3",
+        "x": 200,
+        "y": 2,
+        "width": 29,
+        "height": 29,
+        "vars": {
+         "asset_uri": "art/modern_ring.png"
+        },
+        "children": []
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "sound_3",
+        "x": 204,
+        "y": 6,
+        "width": 21,
+        "height": 21,
+        "vars": {
+         "asset_uri": "art/tile.png"
+        },
+        "children": []
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "sign_3",
+        "x": 205,
+        "y": 7,
+        "width": 19,
+        "height": 19,
+        "vars": {
+         "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+        },
+        "children": []
+       },
+       {
+        "tag": "region",
+        "name": "pick_3",
+        "x": 202,
+        "y": 4,
+        "width": 25,
+        "height": 25,
+        "vars": {},
+        "children": [],
+        "params": {
+         "events": [
+          "input"
+         ]
+        }
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "ring_4",
+        "x": 231,
+        "y": 2,
+        "width": 29,
+        "height": 29,
+        "vars": {
+         "asset_uri": "art/modern_ring.png"
+        },
+        "children": []
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "sound_4",
+        "x": 235,
+        "y": 6,
+        "width": 21,
+        "height": 21,
+        "vars": {
+         "asset_uri": "art/tile.png"
+        },
+        "children": []
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "sign_4",
+        "x": 236,
+        "y": 7,
+        "width": 19,
+        "height": 19,
+        "vars": {
+         "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+        },
+        "children": []
+       },
+       {
+        "tag": "region",
+        "name": "pick_4",
+        "x": 233,
+        "y": 4,
+        "width": 25,
+        "height": 25,
+        "vars": {},
+        "children": [],
+        "params": {
+         "events": [
+          "input"
+         ]
+        }
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "ring_5",
+        "x": 262,
+        "y": 2,
+        "width": 29,
+        "height": 29,
+        "vars": {
+         "asset_uri": "art/modern_ring.png"
+        },
+        "children": []
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "sound_5",
+        "x": 266,
+        "y": 6,
+        "width": 21,
+        "height": 21,
+        "vars": {
+         "asset_uri": "art/tile.png"
+        },
+        "children": []
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "sign_5",
+        "x": 267,
+        "y": 7,
+        "width": 19,
+        "height": 19,
+        "vars": {
+         "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+        },
+        "children": []
+       },
+       {
+        "tag": "region",
+        "name": "pick_5",
+        "x": 264,
+        "y": 4,
+        "width": 25,
+        "height": 25,
+        "vars": {},
+        "children": [],
+        "params": {
+         "events": [
+          "input"
+         ]
+        }
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "ring_6",
+        "x": 293,
+        "y": 2,
+        "width": 29,
+        "height": 29,
+        "vars": {
+         "asset_uri": "art/modern_ring.png"
+        },
+        "children": []
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "sound_6",
+        "x": 297,
+        "y": 6,
+        "width": 21,
+        "height": 21,
+        "vars": {
+         "asset_uri": "art/tile.png"
+        },
+        "children": []
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "sign_6",
+        "x": 298,
+        "y": 7,
+        "width": 19,
+        "height": 19,
+        "vars": {
+         "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+        },
+        "children": []
+       },
+       {
+        "tag": "region",
+        "name": "pick_6",
+        "x": 295,
+        "y": 4,
+        "width": 25,
+        "height": 25,
+        "vars": {},
+        "children": [],
+        "params": {
+         "events": [
+          "input"
+         ]
+        }
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "ring_7",
+        "x": 324,
+        "y": 2,
+        "width": 29,
+        "height": 29,
+        "vars": {
+         "asset_uri": "art/modern_ring.png"
+        },
+        "children": []
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "sound_7",
+        "x": 328,
+        "y": 6,
+        "width": 21,
+        "height": 21,
+        "vars": {
+         "asset_uri": "art/tile.png"
+        },
+        "children": []
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "sign_7",
+        "x": 329,
+        "y": 7,
+        "width": 19,
+        "height": 19,
+        "vars": {
+         "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+        },
+        "children": []
+       },
+       {
+        "tag": "region",
+        "name": "pick_7",
+        "x": 326,
+        "y": 4,
+        "width": 25,
+        "height": 25,
+        "vars": {},
+        "children": [],
+        "params": {
+         "events": [
+          "input"
+         ]
+        }
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "ring_8",
+        "x": 355,
+        "y": 2,
+        "width": 29,
+        "height": 29,
+        "vars": {
+         "asset_uri": "art/modern_ring.png"
+        },
+        "children": []
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "sound_8",
+        "x": 359,
+        "y": 6,
+        "width": 21,
+        "height": 21,
+        "vars": {
+         "asset_uri": "art/tile.png"
+        },
+        "children": []
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "sign_8",
+        "x": 360,
+        "y": 7,
+        "width": 19,
+        "height": 19,
+        "vars": {
+         "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+        },
+        "children": []
+       },
+       {
+        "tag": "region",
+        "name": "pick_8",
+        "x": 357,
+        "y": 4,
+        "width": 25,
+        "height": 25,
+        "vars": {},
+        "children": [],
+        "params": {
+         "events": [
+          "input"
+         ]
+        }
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "ring_9",
+        "x": 386,
+        "y": 2,
+        "width": 29,
+        "height": 29,
+        "vars": {
+         "asset_uri": "art/modern_ring.png"
+        },
+        "children": []
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "sound_9",
+        "x": 390,
+        "y": 6,
+        "width": 21,
+        "height": 21,
+        "vars": {
+         "asset_uri": "art/tile.png"
+        },
+        "children": []
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "sign_9",
+        "x": 391,
+        "y": 7,
+        "width": 19,
+        "height": 19,
+        "vars": {
+         "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+        },
+        "children": []
+       },
+       {
+        "tag": "region",
+        "name": "pick_9",
+        "x": 388,
+        "y": 4,
+        "width": 25,
+        "height": 25,
+        "vars": {},
+        "children": [],
+        "params": {
+         "events": [
+          "input"
+         ]
+        }
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "bin",
+        "x": 437,
+        "y": 11,
+        "width": 9,
+        "height": 10,
+        "vars": {
+         "asset_uri": "habbo-window-manager-com-common_trashcan_small",
+         "stretched_x": false,
+         "stretched_y": false
+        },
+        "children": [],
+        "color": 4285230178,
+        "params": {
+         "scale": [
+          "move",
+          "fixed"
+         ]
+        }
+       },
+       {
+        "tag": "region",
+        "name": "take_out",
+        "x": 429,
+        "y": 4,
+        "width": 25,
+        "height": 25,
+        "vars": {},
+        "children": [],
+        "params": {
+         "events": [
+          "input"
+         ],
+         "scale": [
+          "move",
+          "fixed"
+         ]
+        }
+       }
+      ],
+      "style": "109",
+      "color": 4294967295
+     },
+     {
+      "tag": "border",
+      "name": "song",
+      "x": 0,
+      "y": 0,
+      "width": 652,
+      "height": 60,
+      "vars": {},
+      "children": [
+       {
+        "tag": "border",
+        "name": "song_tile",
+        "x": 7,
+        "y": 6,
+        "width": 48,
+        "height": 48,
+        "vars": {},
+        "children": [
+         {
+          "tag": "static_bitmap",
+          "name": "song_icon",
+          "x": 5,
+          "y": 5,
+          "width": 37,
+          "height": 37,
+          "vars": {
+           "asset_uri": "habbo-room-ui-com-icon_cd_small",
+           "stretched_x": false,
+           "stretched_y": false
+          },
+          "children": []
+         }
+        ],
+        "style": "102",
+        "color": 4293914599
+       },
+       {
+        "tag": "text",
+        "name": "song_name",
+        "x": 67,
+        "y": 12,
+        "width": 190,
+        "height": 18,
+        "vars": {
+         "text_color": 2368799,
+         "auto_size": "none",
+         "bold": true
+        },
+        "children": [],
+        "style": "3"
+       },
+       {
+        "tag": "text",
+        "name": "song_detail",
+        "x": 67,
+        "y": 31,
+        "width": 190,
+        "height": 18,
+        "vars": {
+         "text_color": 6908512,
+         "auto_size": "none"
+        },
+        "children": [],
+        "style": "3"
+       },
+       {
+        "tag": "border",
+        "name": "song_open",
+        "x": 264,
+        "y": 19,
+        "width": 74,
+        "height": 21,
+        "vars": {},
+        "children": [
+         {
+          "tag": "text",
+          "name": "song_open_text",
+          "x": 4,
+          "y": 2,
+          "width": 66,
+          "height": 17,
+          "vars": {
+           "text_color": 4609627,
+           "auto_size": "center"
+          },
+          "children": [],
+          "style": "3"
+         }
+        ],
+        "style": "109",
+        "color": 4294963916,
+        "params": {
+         "scale": [
+          "move",
+          "fixed"
+         ]
+        }
+       },
+       {
+        "tag": "button",
+        "name": "open",
+        "x": 350,
+        "y": 17,
+        "width": 68,
+        "height": 27,
+        "vars": {
+         "text_style": "button_shiny_regular"
+        },
+        "children": [],
+        "style": "3",
+        "limits": [
+         68,
+         68,
+         null,
+         null
+        ],
+        "params": {
+         "events": [
+          "input"
+         ],
+         "scale": [
+          "move",
+          "fixed"
+         ]
+        }
+       },
+       {
+        "tag": "button",
+        "name": "burn",
+        "x": 424,
+        "y": 17,
+        "width": 136,
+        "height": 27,
+        "vars": {
+         "text_style": "button_shiny_regular"
+        },
+        "children": [],
+        "style": "3",
+        "limits": [
+         136,
+         136,
+         null,
+         null
+        ],
+        "params": {
+         "events": [
+          "input"
+         ],
+         "scale": [
+          "move",
+          "fixed"
+         ]
+        }
+       },
+       {
+        "tag": "button",
+        "name": "delete",
+        "x": 566,
+        "y": 17,
+        "width": 74,
+        "height": 27,
+        "vars": {
+         "text_style": "button_shiny_regular"
+        },
+        "children": [],
+        "style": "3",
+        "limits": [
+         74,
+         74,
+         null,
+         null
+        ],
+        "params": {
+         "events": [
+          "input"
+         ],
+         "scale": [
+          "move",
+          "fixed"
+         ]
+        }
+       }
+      ],
+      "style": "109",
+      "color": 4294967295
+     },
+     {
+      "tag": "text",
+      "name": "time",
+      "x": 0,
+      "y": 0,
+      "width": 40,
+      "height": 14,
+      "vars": {
+       "text_color": 6579802,
+       "auto_size": "none",
+       "font_size": 10
+      },
+      "children": [],
+      "style": "3"
+     },
+     {
+      "tag": "static_bitmap",
+      "name": "needle",
+      "x": 0,
+      "y": 0,
+      "width": 23,
+      "height": 114,
+      "vars": {
+       "asset_uri": "art/modern_needle.png"
+      },
+      "children": []
+     },
+     {
+      "tag": "container",
+      "name": "block",
+      "x": 0,
+      "y": 0,
+      "width": 42,
+      "height": 21,
+      "vars": {},
+      "children": [
+       {
+        "tag": "static_bitmap",
+        "name": "block_left",
+        "x": 0,
+        "y": 0,
+        "width": 5,
+        "height": 21,
+        "vars": {
+         "asset_uri": "art/modern_block_left.png"
+        },
+        "children": []
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "block_middle",
+        "x": 5,
+        "y": 0,
+        "width": 32,
+        "height": 21,
+        "vars": {
+         "asset_uri": "art/modern_block_middle.png"
+        },
+        "children": [],
+        "params": {
+         "scale": [
+          "stretch",
+          "fixed"
+         ]
+        }
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "block_right",
+        "x": 37,
+        "y": 0,
+        "width": 5,
+        "height": 21,
+        "vars": {
+         "asset_uri": "art/modern_block_right.png"
+        },
+        "children": [],
+        "params": {
+         "scale": [
+          "move",
+          "fixed"
+         ]
+        }
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "block_sign",
+        "x": 1,
+        "y": 1,
+        "width": 19,
+        "height": 19,
+        "vars": {
+         "asset_uri": "habbo-window-manager-com-traxeditor_module_icons"
+        },
+        "children": []
+       }
+      ],
+      "style": "3"
+     },
+     {
+      "tag": "region",
+      "name": "lift",
+      "x": 0,
+      "y": 0,
+      "width": 40,
+      "height": 9,
+      "vars": {},
+      "children": [
+       {
+        "tag": "static_bitmap",
+        "name": "lift_left",
+        "x": 0,
+        "y": 0,
+        "width": 4,
+        "height": 9,
+        "vars": {
+         "asset_uri": "art/modern_lift_left.png"
+        },
+        "children": []
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "lift_middle",
+        "x": 4,
+        "y": 0,
+        "width": 32,
+        "height": 9,
+        "vars": {
+         "asset_uri": "art/modern_lift_middle.png"
+        },
+        "children": [],
+        "params": {
+         "scale": [
+          "stretch",
+          "fixed"
+         ]
+        }
+       },
+       {
+        "tag": "static_bitmap",
+        "name": "lift_right",
+        "x": 36,
+        "y": 0,
+        "width": 4,
+        "height": 9,
+        "vars": {
+         "asset_uri": "art/modern_lift_right.png"
+        },
+        "children": [],
+        "params": {
+         "scale": [
+          "move",
+          "fixed"
+         ]
+        }
+       }
+      ],
+      "style": "3",
+      "params": {
+       "events": [
+        "input",
+        "dragTarget",
+        "dragTrigger"
+       ]
+      }
+     }
+    ],
+    "style": "3",
+    "hidden": true
+   }
+  ],
+  "skins": {
+   "scrollable_itemlist_vertical:100": {
+    "name": "habbo_window_layout_scrollable_itemlist",
+    "width": 40,
+    "height": 40,
+    "elements": [
+     {
+      "tag": "itemlist_vertical",
+      "name": "_ITEMLIST",
+      "x": 0,
+      "y": 0,
+      "width": 31,
+      "height": 40,
+      "vars": {},
+      "children": [],
+      "style": "100",
+      "params": {
+       "events": [
+        "input"
+       ],
+       "parentGraphics": true,
+       "scale": [
+        "stretch",
+        "stretch"
+       ]
+      },
+      "tags": [
+       "_ITEMLIST",
+       "_EXCLUDE",
+       "_INTERNAL"
+      ]
+     },
+     {
+      "tag": "scrollbar_vertical",
+      "name": "_SCROLLBAR",
+      "x": 31,
+      "y": 0,
+      "width": 9,
+      "height": 40,
+      "vars": {},
+      "children": [],
+      "style": "100",
+      "params": {
+       "events": [
+        "input"
+       ],
+       "parentGraphics": true,
+       "scale": [
+        "move",
+        "stretch"
+       ]
+      },
+      "tags": [
+       "_SCROLLBAR",
+       "_EXCLUDE",
+       "_INTERNAL"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}
