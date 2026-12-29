@@ -81,3 +81,7 @@ scripts/box.sh --out dist npm run package # builds dist/trax and the package
 - `client/src/`: the editor's state (`useTraxEditor.ts`), the two views (`ClassicView.tsx` and `ModernView.tsx`) and the preview.
 - `scripts/draw-art.mjs` draws the classic view's art and `scripts/build-window.mjs` writes its windows, from `client/src/layout.ts`. For the modern one they are `scripts/draw-modern.mjs` and `scripts/build-modern.mjs`, from `client/src/modernLayout.ts`.
 - `scripts/measure-samples.mjs` measures the sounds and writes `server/SampleBars.cs` and `client/src/samples.json`.
+
+## License
+
+[MIT](LICENSE)
