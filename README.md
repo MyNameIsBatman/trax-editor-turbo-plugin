@@ -2,6 +2,14 @@
 
 A Turbo Cloud plugin that puts the sound machines' song editor in the game, in the classic window or a modern one. Players compose with the cartridges (`sound_set_<n>`) in their inventory, save their songs and burn a `song_disk`, which plays in the jukebox.
 
+**Classic view**
+
+![The classic Trax Editor window, with four cartridges inserted and a song on the timeline](docs/classic.png)
+
+**Modern view**
+
+![The modern Trax Editor window, with the same song](docs/modern.png)
+
 ## For players
 
 1. In a room with a sound machine of yours, double-click it, or click it and choose **Trax Editor**. The double click also turns the machine's music on or off, as always.
